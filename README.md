@@ -2,7 +2,8 @@ Smart‑Home Dashboard 🏠
 A modern, responsive, vanilla HTML/CSS/JS smart‑home control panel with a collapsible sidebar, dark/light themes, device toggles, animated energy tiles, a conic‑gauge AC dial, and a CCTV preview. Everything persists with localStorage and 
 runs offline in any modern browser. 
 
-Features ✅
+**Features** ✅
+
 Collapsible sidebar rail with smooth transitions and ARIA states ↔️
 
 One‑click dark/light theme switch using CSS variables 🌙☀️
